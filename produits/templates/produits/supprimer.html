@@ -1,0 +1,20 @@
+{% extends 'produits/base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card shadow border-danger">
+            <div class="card-header bg-danger text-white">
+                <h4>Confirmer la suppression</h4>
+            </div>
+            <div class="card-body text-center">
+                <p class="fs-5">Voulez-vous supprimer <strong>{{ produit.nom }}</strong> ?</p>
+                <form method="post">
+                    {% csrf_token %}
+                    <a href="{% url 'liste_produits' %}" class="btn btn-secondary me-2">Annuler</a>
+                    <button type="submit" class="btn btn-danger">Supprimer</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

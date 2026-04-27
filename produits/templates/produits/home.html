@@ -1,0 +1,42 @@
+{% extends 'produits/base.html' %}
+{% block content %}
+<div class="py-5 text-center">
+    <div class="mb-4">
+        <i class="bi bi-box-seam" style="font-size: 5rem; color: #212529;"></i>
+    </div>
+    <h1 class="display-4 fw-bold">Gestion des Produits</h1>
+    <p class="lead text-muted mt-3">Gérez votre stock facilement — ajoutez, modifiez et supprimez vos produits en quelques clics.</p>
+    <div class="mt-4 d-flex justify-content-center gap-3">
+        <a href="{% url 'liste_produits' %}" class="btn btn-dark btn-lg px-5">
+            <i class="bi bi-list-ul"></i> Voir les produits
+        </a>
+        <a href="{% url 'ajouter_produit' %}" class="btn btn-success btn-lg px-5">
+            <i class="bi bi-plus-circle"></i> Ajouter un produit
+        </a>
+    </div>
+</div>
+
+<div class="row mt-5 text-center">
+    <div class="col-md-4">
+        <div class="card shadow-sm p-4 h-100">
+            <i class="bi bi-plus-circle fs-1 text-success"></i>
+            <h5 class="mt-3">Ajouter</h5>
+            <p class="text-muted">Ajoutez de nouveaux produits à votre stock.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card shadow-sm p-4 h-100">
+            <i class="bi bi-pencil-square fs-1 text-warning"></i>
+            <h5 class="mt-3">Modifier</h5>
+            <p class="text-muted">Mettez à jour les informations de vos produits.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card shadow-sm p-4 h-100">
+            <i class="bi bi-trash fs-1 text-danger"></i>
+            <h5 class="mt-3">Supprimer</h5>
+            <p class="text-muted">Supprimez les produits qui ne sont plus disponibles.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
